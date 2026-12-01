@@ -1,0 +1,16 @@
+# preflight_check 跳过清单
+# 本仓库是「检测工具 + 说明文档」，以下文件按设计必须出现被检测的关键词，
+# 因此不参与关键词扫描（路径与凭据类检查仍应人工复核）。
+#
+# 每行一个相对路径 glob，# 开头为注释。不要把业务代码加进来。
+
+# 规则定义本身
+scripts/preflight_check.sh
+
+# CI 中的测试固件（刻意构造含敏感字样的样本）
+.github/workflows/ci.yml
+
+# 说明文档与检查清单（引用关键词作为示例）
+SKILL.md
+README.md
+references/*.md

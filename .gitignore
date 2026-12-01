@@ -1,0 +1,30 @@
+# ---- 操作系统 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- 编辑器 / IDE ----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ---- 临时文件与调试产物 ----
+*.tmp
+*.log
+_tmp/
+tmp/
+scratch/
+
+# ---- 本地配置与凭据（绝不要提交）----
+.env
+.env.*
+*.local
+*.key
+*.pem
+credentials.*
+
+# ---- 脚本运行产物 ----
+*.release.json
+payload.tmp
